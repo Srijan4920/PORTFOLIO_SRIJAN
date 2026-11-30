@@ -3,441 +3,441 @@
     {
       "symbol": "AAPL",
       "currency": "$",
-      "price": 358.54,
-      "change": 0.33,
-      "change_pct": 0.09,
-      "is_positive": true
+      "price": 354.0,
+      "change": -5.05,
+      "change_pct": -1.41,
+      "is_positive": false
     },
     {
       "symbol": "MSFT",
       "currency": "$",
-      "price": 492.85,
-      "change": -6.91,
-      "change_pct": -1.38,
+      "price": 487.2,
+      "change": -7.42,
+      "change_pct": -1.5,
       "is_positive": false
     },
     {
       "symbol": "NVDA",
       "currency": "$",
-      "price": 150.49,
-      "change": -1.41,
-      "change_pct": -0.93,
-      "is_positive": false
+      "price": 152.55,
+      "change": 5.21,
+      "change_pct": 3.54,
+      "is_positive": true
     },
     {
       "symbol": "GOOGL",
       "currency": "$",
-      "price": 274.96,
-      "change": -4.18,
-      "change_pct": -1.5,
-      "is_positive": false
+      "price": 295.16,
+      "change": 16.64,
+      "change_pct": 5.98,
+      "is_positive": true
     },
     {
       "symbol": "TSLA",
       "currency": "$",
-      "price": 400.0,
-      "change": 8.66,
-      "change_pct": 2.21,
-      "is_positive": true
+      "price": 413.73,
+      "change": -1.5,
+      "change_pct": -0.36,
+      "is_positive": false
     },
     {
       "symbol": "META",
       "currency": "$",
-      "price": 628.96,
-      "change": 0.57,
-      "change_pct": 0.09,
+      "price": 633.47,
+      "change": 2.55,
+      "change_pct": 0.4,
       "is_positive": true
     },
     {
       "symbol": "AMZN",
       "currency": "$",
-      "price": 254.12,
-      "change": 3.67,
-      "change_pct": 1.47,
+      "price": 258.74,
+      "change": 2.04,
+      "change_pct": 0.79,
       "is_positive": true
     },
     {
       "symbol": "AMD",
       "currency": "$",
-      "price": 424.54,
-      "change": 4.27,
-      "change_pct": 1.02,
-      "is_positive": true
+      "price": 427.78,
+      "change": -6.87,
+      "change_pct": -1.58,
+      "is_positive": false
     },
     {
       "symbol": "INTC",
       "currency": "$",
-      "price": 57.4,
-      "change": 0.85,
-      "change_pct": 1.5,
+      "price": 59.2,
+      "change": 1.06,
+      "change_pct": 1.82,
       "is_positive": true
     },
     {
       "symbol": "QCOM",
       "currency": "$",
-      "price": 179.27,
-      "change": 5.87,
-      "change_pct": 3.39,
-      "is_positive": true
+      "price": 170.73,
+      "change": -10.73,
+      "change_pct": -5.91,
+      "is_positive": false
     },
     {
       "symbol": "AVGO",
       "currency": "$",
-      "price": 312.34,
-      "change": 7.13,
-      "change_pct": 2.34,
+      "price": 324.3,
+      "change": 0.65,
+      "change_pct": 0.2,
       "is_positive": true
     },
     {
       "symbol": "TSM",
       "currency": "$",
-      "price": 353.34,
-      "change": 0.7,
-      "change_pct": 0.2,
-      "is_positive": true
+      "price": 365.37,
+      "change": -0.63,
+      "change_pct": -0.17,
+      "is_positive": false
     },
     {
       "symbol": "ARM",
       "currency": "$",
-      "price": 171.55,
-      "change": 0.37,
-      "change_pct": 0.22,
-      "is_positive": true
+      "price": 171.32,
+      "change": -4.01,
+      "change_pct": -2.29,
+      "is_positive": false
     },
     {
       "symbol": "MU",
       "currency": "$",
-      "price": 646.95,
-      "change": 16.82,
-      "change_pct": 2.67,
+      "price": 690.46,
+      "change": 15.49,
+      "change_pct": 2.3,
       "is_positive": true
     },
     {
       "symbol": "NFLX",
       "currency": "$",
-      "price": 60.93,
-      "change": 0.95,
-      "change_pct": 1.58,
+      "price": 61.58,
+      "change": 1.12,
+      "change_pct": 1.86,
       "is_positive": true
     },
     {
       "symbol": "ORCL",
       "currency": "$",
-      "price": 107.13,
-      "change": 0.33,
-      "change_pct": 0.31,
+      "price": 110.44,
+      "change": 2.21,
+      "change_pct": 2.04,
       "is_positive": true
     },
     {
       "symbol": "IBM",
       "currency": "$",
-      "price": 248.08,
-      "change": 2.46,
-      "change_pct": 1.0,
-      "is_positive": true
+      "price": 245.24,
+      "change": -1.76,
+      "change_pct": -0.71,
+      "is_positive": false
     },
     {
       "symbol": "CRM",
       "currency": "$",
-      "price": 198.21,
-      "change": 0.68,
-      "change_pct": 0.34,
-      "is_positive": true
+      "price": 193.56,
+      "change": -2.52,
+      "change_pct": -1.29,
+      "is_positive": false
     },
     {
       "symbol": "ADBE",
       "currency": "$",
-      "price": 234.79,
-      "change": 1.94,
-      "change_pct": 0.83,
-      "is_positive": true
+      "price": 226.43,
+      "change": -5.95,
+      "change_pct": -2.56,
+      "is_positive": false
     },
     {
       "symbol": "PLTR",
       "currency": "$",
-      "price": 172.17,
-      "change": 2.28,
-      "change_pct": 1.34,
-      "is_positive": true
+      "price": 168.39,
+      "change": -4.99,
+      "change_pct": -2.88,
+      "is_positive": false
     },
     {
       "symbol": "NOW",
       "currency": "$",
-      "price": 92.8,
-      "change": -0.4,
-      "change_pct": -0.43,
+      "price": 90.68,
+      "change": -1.37,
+      "change_pct": -1.49,
       "is_positive": false
     },
     {
       "symbol": "SNOW",
       "currency": "$",
-      "price": 276.29,
-      "change": 4.1,
-      "change_pct": 1.51,
+      "price": 291.21,
+      "change": 10.2,
+      "change_pct": 3.63,
       "is_positive": true
     },
     {
       "symbol": "PANW",
       "currency": "$",
-      "price": 366.76,
-      "change": 23.32,
-      "change_pct": 6.79,
+      "price": 403.96,
+      "change": 24.95,
+      "change_pct": 6.58,
       "is_positive": true
     },
     {
       "symbol": "INTU",
       "currency": "$",
-      "price": 271.94,
-      "change": -2.32,
+      "price": 270.54,
+      "change": -2.33,
       "change_pct": -0.85,
       "is_positive": false
     },
     {
       "symbol": "WDAY",
       "currency": "$",
-      "price": 181.93,
-      "change": 2.55,
-      "change_pct": 1.42,
-      "is_positive": true
+      "price": 177.6,
+      "change": -2.4,
+      "change_pct": -1.33,
+      "is_positive": false
     },
     {
       "symbol": "JPM",
       "currency": "$",
-      "price": 322.96,
-      "change": 1.01,
-      "change_pct": 0.31,
-      "is_positive": true
+      "price": 322.31,
+      "change": -3.58,
+      "change_pct": -1.1,
+      "is_positive": false
     },
     {
       "symbol": "V",
       "currency": "$",
-      "price": 429.56,
-      "change": 5.81,
-      "change_pct": 1.37,
-      "is_positive": true
+      "price": 428.75,
+      "change": -2.25,
+      "change_pct": -0.52,
+      "is_positive": false
     },
     {
       "symbol": "MA",
       "currency": "$",
-      "price": 666.96,
-      "change": 6.96,
-      "change_pct": 1.05,
-      "is_positive": true
+      "price": 663.77,
+      "change": -3.66,
+      "change_pct": -0.55,
+      "is_positive": false
     },
     {
       "symbol": "BAC",
       "currency": "$",
-      "price": 49.07,
-      "change": -0.17,
-      "change_pct": -0.35,
+      "price": 48.64,
+      "change": -0.35,
+      "change_pct": -0.7,
       "is_positive": false
     },
     {
       "symbol": "WFC",
       "currency": "$",
-      "price": 82.28,
-      "change": 0.28,
-      "change_pct": 0.34,
-      "is_positive": true
+      "price": 81.39,
+      "change": -0.56,
+      "change_pct": -0.68,
+      "is_positive": false
     },
     {
       "symbol": "GS",
       "currency": "$",
-      "price": 812.87,
-      "change": -5.73,
-      "change_pct": -0.7,
-      "is_positive": false
+      "price": 830.53,
+      "change": 3.06,
+      "change_pct": 0.37,
+      "is_positive": true
     },
     {
       "symbol": "MS",
       "currency": "$",
-      "price": 170.88,
-      "change": -1.01,
-      "change_pct": -0.59,
+      "price": 172.13,
+      "change": -0.55,
+      "change_pct": -0.32,
       "is_positive": false
     },
     {
       "symbol": "PYPL",
       "currency": "$",
-      "price": 59.14,
-      "change": 1.11,
-      "change_pct": 1.91,
+      "price": 59.16,
+      "change": 0.25,
+      "change_pct": 0.42,
       "is_positive": true
     },
     {
       "symbol": "COIN",
       "currency": "$",
-      "price": 107.04,
-      "change": -1.49,
-      "change_pct": -1.37,
+      "price": 103.91,
+      "change": -2.09,
+      "change_pct": -1.97,
       "is_positive": false
     },
     {
       "symbol": "WMT",
       "currency": "$",
-      "price": 133.13,
-      "change": 1.25,
-      "change_pct": 0.95,
-      "is_positive": true
+      "price": 130.03,
+      "change": -2.9,
+      "change_pct": -2.18,
+      "is_positive": false
     },
     {
       "symbol": "DIS",
       "currency": "$",
-      "price": 127.24,
-      "change": 1.79,
-      "change_pct": 1.43,
+      "price": 128.59,
+      "change": 1.29,
+      "change_pct": 1.01,
       "is_positive": true
     },
     {
       "symbol": "UBER",
       "currency": "$",
-      "price": 66.63,
-      "change": -0.72,
-      "change_pct": -1.07,
+      "price": 65.84,
+      "change": -0.65,
+      "change_pct": -0.98,
       "is_positive": false
     },
     {
       "symbol": "KO",
       "currency": "$",
-      "price": 97.4,
-      "change": 0.61,
-      "change_pct": 0.63,
-      "is_positive": true
+      "price": 95.94,
+      "change": -1.46,
+      "change_pct": -1.5,
+      "is_positive": false
     },
     {
       "symbol": "PEP",
       "currency": "$",
-      "price": 144.6,
-      "change": 0.89,
-      "change_pct": 0.62,
-      "is_positive": true
+      "price": 142.19,
+      "change": -1.56,
+      "change_pct": -1.09,
+      "is_positive": false
     },
     {
       "symbol": "NKE",
       "currency": "$",
-      "price": 37.32,
-      "change": 0.51,
-      "change_pct": 1.39,
-      "is_positive": true
+      "price": 36.27,
+      "change": -0.68,
+      "change_pct": -1.84,
+      "is_positive": false
     },
     {
       "symbol": "COST",
       "currency": "$",
-      "price": 1097.81,
-      "change": 11.77,
-      "change_pct": 1.08,
-      "is_positive": true
+      "price": 1079.73,
+      "change": -16.27,
+      "change_pct": -1.48,
+      "is_positive": false
     },
     {
       "symbol": "SBUX",
       "currency": "$",
-      "price": 108.8,
-      "change": 0.93,
-      "change_pct": 0.86,
+      "price": 109.26,
+      "change": 0.94,
+      "change_pct": 0.87,
       "is_positive": true
     },
     {
       "symbol": "TGT",
       "currency": "$",
-      "price": 171.97,
-      "change": -0.03,
-      "change_pct": -0.02,
+      "price": 170.99,
+      "change": -1.81,
+      "change_pct": -1.05,
       "is_positive": false
     },
     {
       "symbol": "CAT",
       "currency": "$",
-      "price": 561.74,
-      "change": 0.92,
-      "change_pct": 0.16,
+      "price": 572.28,
+      "change": 1.39,
+      "change_pct": 0.24,
       "is_positive": true
     },
     {
       "symbol": "GE",
       "currency": "$",
-      "price": 323.94,
-      "change": 1.59,
-      "change_pct": 0.49,
+      "price": 331.7,
+      "change": 5.7,
+      "change_pct": 1.75,
       "is_positive": true
     },
     {
       "symbol": "HON",
       "currency": "$",
-      "price": 228.48,
-      "change": 0.02,
-      "change_pct": 0.01,
-      "is_positive": true
+      "price": 228.18,
+      "change": -2.87,
+      "change_pct": -1.24,
+      "is_positive": false
     },
     {
       "symbol": "NOC",
       "currency": "$",
-      "price": 561.47,
-      "change": 1.47,
-      "change_pct": 0.26,
-      "is_positive": true
+      "price": 558.59,
+      "change": -0.42,
+      "change_pct": -0.08,
+      "is_positive": false
     },
     {
       "symbol": "LMT",
       "currency": "$",
-      "price": 605.88,
-      "change": 0.58,
-      "change_pct": 0.1,
+      "price": 610.65,
+      "change": 1.76,
+      "change_pct": 0.29,
       "is_positive": true
     },
     {
       "symbol": "DE",
       "currency": "$",
-      "price": 654.24,
-      "change": 3.89,
-      "change_pct": 0.6,
-      "is_positive": true
+      "price": 658.96,
+      "change": -1.04,
+      "change_pct": -0.16,
+      "is_positive": false
     },
     {
       "symbol": "FDX",
       "currency": "$",
-      "price": 311.6,
-      "change": 0.6,
-      "change_pct": 0.19,
+      "price": 316.04,
+      "change": 4.04,
+      "change_pct": 1.29,
       "is_positive": true
     },
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 59630.56,
-      "change": -323.1,
-      "change_pct": -0.54,
+      "price": 59590.01,
+      "change": -363.64,
+      "change_pct": -0.61,
       "is_positive": false
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1662.84,
-      "change": 8.27,
-      "change_pct": 0.5,
+      "price": 1663.9,
+      "change": 9.33,
+      "change_pct": 0.56,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 71.67,
-      "change": 0.33,
-      "change_pct": 0.46,
+      "price": 72.51,
+      "change": 1.17,
+      "change_pct": 1.63,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 553.09,
-      "change": -1.45,
-      "change_pct": -0.26,
+      "price": 554.16,
+      "change": -0.38,
+      "change_pct": -0.07,
       "is_positive": false
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
-      "price": 0.14,
+      "price": 0.15,
       "change": 0.0,
-      "change_pct": 0.36,
+      "change_pct": 2.2,
       "is_positive": true
     },
     {
@@ -445,7 +445,7 @@
       "currency": "$",
       "price": 0.94,
       "change": 0.0,
-      "change_pct": 0.47,
+      "change_pct": 0.46,
       "is_positive": true
     },
     {
@@ -453,24 +453,24 @@
       "currency": "$",
       "price": 0.06,
       "change": 0.0,
-      "change_pct": 1.65,
+      "change_pct": 3.24,
       "is_positive": true
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.64,
-      "change": 0.01,
-      "change_pct": 2.07,
+      "price": 0.66,
+      "change": 0.03,
+      "change_pct": 4.78,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 9.09,
-      "change": -0.06,
-      "change_pct": -0.65,
-      "is_positive": false
+      "price": 9.23,
+      "change": 0.08,
+      "change_pct": 0.89,
+      "is_positive": true
     },
     {
       "symbol": "RELIANCE",
