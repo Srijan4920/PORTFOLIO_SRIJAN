@@ -12,64 +12,64 @@
       "symbol": "MSFT",
       "currency": "$",
       "price": 487.2,
-      "change": -7.42,
-      "change_pct": -1.5,
+      "change": -6.8,
+      "change_pct": -1.38,
       "is_positive": false
     },
     {
       "symbol": "NVDA",
       "currency": "$",
       "price": 152.55,
-      "change": 5.21,
-      "change_pct": 3.54,
+      "change": 5.23,
+      "change_pct": 3.55,
       "is_positive": true
     },
     {
       "symbol": "GOOGL",
       "currency": "$",
       "price": 295.16,
-      "change": 16.64,
-      "change_pct": 5.98,
+      "change": 16.7,
+      "change_pct": 6.0,
       "is_positive": true
     },
     {
       "symbol": "TSLA",
       "currency": "$",
       "price": 413.73,
-      "change": -1.5,
-      "change_pct": -0.36,
+      "change": -1.29,
+      "change_pct": -0.31,
       "is_positive": false
     },
     {
       "symbol": "META",
       "currency": "$",
       "price": 633.47,
-      "change": 2.55,
-      "change_pct": 0.4,
+      "change": 2.64,
+      "change_pct": 0.42,
       "is_positive": true
     },
     {
       "symbol": "AMZN",
       "currency": "$",
       "price": 258.74,
-      "change": 2.04,
-      "change_pct": 0.79,
+      "change": 2.05,
+      "change_pct": 0.8,
       "is_positive": true
     },
     {
       "symbol": "AMD",
       "currency": "$",
       "price": 427.78,
-      "change": -6.87,
-      "change_pct": -1.58,
+      "change": -6.51,
+      "change_pct": -1.5,
       "is_positive": false
     },
     {
       "symbol": "INTC",
       "currency": "$",
       "price": 59.2,
-      "change": 1.06,
-      "change_pct": 1.82,
+      "change": 1.1,
+      "change_pct": 1.89,
       "is_positive": true
     },
     {
@@ -84,8 +84,8 @@
       "symbol": "AVGO",
       "currency": "$",
       "price": 324.3,
-      "change": 0.65,
-      "change_pct": 0.2,
+      "change": 1.27,
+      "change_pct": 0.39,
       "is_positive": true
     },
     {
@@ -100,16 +100,16 @@
       "symbol": "ARM",
       "currency": "$",
       "price": 171.32,
-      "change": -4.01,
-      "change_pct": -2.29,
+      "change": -4.69,
+      "change_pct": -2.66,
       "is_positive": false
     },
     {
       "symbol": "MU",
       "currency": "$",
       "price": 690.46,
-      "change": 15.49,
-      "change_pct": 2.3,
+      "change": 15.71,
+      "change_pct": 2.33,
       "is_positive": true
     },
     {
@@ -117,7 +117,7 @@
       "currency": "$",
       "price": 61.58,
       "change": 1.12,
-      "change_pct": 1.86,
+      "change_pct": 1.85,
       "is_positive": true
     },
     {
@@ -148,8 +148,8 @@
       "symbol": "ADBE",
       "currency": "$",
       "price": 226.43,
-      "change": -5.95,
-      "change_pct": -2.56,
+      "change": -5.9,
+      "change_pct": -2.54,
       "is_positive": false
     },
     {
@@ -220,7 +220,7 @@
       "symbol": "MA",
       "currency": "$",
       "price": 663.77,
-      "change": -3.66,
+      "change": -3.67,
       "change_pct": -0.55,
       "is_positive": false
     },
@@ -229,7 +229,7 @@
       "currency": "$",
       "price": 48.64,
       "change": -0.35,
-      "change_pct": -0.7,
+      "change_pct": -0.71,
       "is_positive": false
     },
     {
@@ -260,8 +260,8 @@
       "symbol": "PYPL",
       "currency": "$",
       "price": 59.16,
-      "change": 0.25,
-      "change_pct": 0.42,
+      "change": 0.5,
+      "change_pct": 0.85,
       "is_positive": true
     },
     {
@@ -276,8 +276,8 @@
       "symbol": "WMT",
       "currency": "$",
       "price": 130.03,
-      "change": -2.9,
-      "change_pct": -2.18,
+      "change": -2.94,
+      "change_pct": -2.21,
       "is_positive": false
     },
     {
@@ -308,8 +308,8 @@
       "symbol": "PEP",
       "currency": "$",
       "price": 142.19,
-      "change": -1.56,
-      "change_pct": -1.09,
+      "change": -1.87,
+      "change_pct": -1.3,
       "is_positive": false
     },
     {
@@ -324,8 +324,8 @@
       "symbol": "COST",
       "currency": "$",
       "price": 1079.73,
-      "change": -16.27,
-      "change_pct": -1.48,
+      "change": -15.92,
+      "change_pct": -1.45,
       "is_positive": false
     },
     {
@@ -364,8 +364,8 @@
       "symbol": "HON",
       "currency": "$",
       "price": 228.18,
-      "change": -2.87,
-      "change_pct": -1.24,
+      "change": -2.58,
+      "change_pct": -1.12,
       "is_positive": false
     },
     {
@@ -403,530 +403,530 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 59590.01,
-      "change": -363.64,
-      "change_pct": -0.61,
-      "is_positive": false
+      "price": 60885.72,
+      "change": 1343.71,
+      "change_pct": 2.26,
+      "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1663.9,
-      "change": 9.33,
-      "change_pct": 0.56,
+      "price": 1709.34,
+      "change": 46.09,
+      "change_pct": 2.77,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 72.51,
-      "change": 1.17,
-      "change_pct": 1.63,
+      "price": 73.49,
+      "change": 1.02,
+      "change_pct": 1.41,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 554.16,
-      "change": -0.38,
-      "change_pct": -0.07,
-      "is_positive": false
+      "price": 562.36,
+      "change": 8.36,
+      "change_pct": 1.51,
+      "is_positive": true
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
       "price": 0.15,
       "change": 0.0,
-      "change_pct": 2.2,
+      "change_pct": 2.46,
       "is_positive": true
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.94,
-      "change": 0.0,
-      "change_pct": 0.46,
+      "price": 0.95,
+      "change": 0.01,
+      "change_pct": 1.0,
       "is_positive": true
     },
     {
       "symbol": "DOGE-USD",
       "currency": "$",
       "price": 0.06,
-      "change": 0.0,
-      "change_pct": 3.24,
-      "is_positive": true
+      "change": -0.0,
+      "change_pct": -0.13,
+      "is_positive": false
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.66,
-      "change": 0.03,
-      "change_pct": 4.78,
+      "price": 0.68,
+      "change": 0.02,
+      "change_pct": 2.39,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 9.23,
-      "change": 0.08,
-      "change_pct": 0.89,
+      "price": 9.22,
+      "change": 0.01,
+      "change_pct": 0.06,
       "is_positive": true
     },
     {
       "symbol": "RELIANCE",
       "currency": "₹",
-      "price": 1383.4,
-      "change": -5.6,
-      "change_pct": -0.4,
+      "price": 1369.1,
+      "change": -8.9,
+      "change_pct": -0.65,
       "is_positive": false
     },
     {
       "symbol": "TCS",
       "currency": "₹",
-      "price": 2600.2,
-      "change": 18.3,
-      "change_pct": 0.71,
+      "price": 2625.1,
+      "change": 35.1,
+      "change_pct": 1.36,
       "is_positive": true
     },
     {
       "symbol": "INFY",
       "currency": "₹",
-      "price": 1184.4,
-      "change": 23.4,
-      "change_pct": 2.02,
+      "price": 1176.7,
+      "change": 9.8,
+      "change_pct": 0.84,
       "is_positive": true
     },
     {
       "symbol": "WIPRO",
       "currency": "₹",
-      "price": 193.56,
-      "change": 0.56,
-      "change_pct": 0.29,
+      "price": 195.68,
+      "change": 3.09,
+      "change_pct": 1.6,
       "is_positive": true
     },
     {
       "symbol": "HCLTECH",
       "currency": "₹",
-      "price": 1434.8,
-      "change": 5.8,
-      "change_pct": 0.41,
-      "is_positive": true
+      "price": 1433.6,
+      "change": -1.0,
+      "change_pct": -0.07,
+      "is_positive": false
     },
     {
       "symbol": "TECHM",
       "currency": "₹",
-      "price": 950.5,
-      "change": 39.5,
-      "change_pct": 4.34,
-      "is_positive": true
+      "price": 924.45,
+      "change": -26.05,
+      "change_pct": -2.74,
+      "is_positive": false
     },
     {
       "symbol": "HDFCBANK",
       "currency": "₹",
-      "price": 874.3,
-      "change": 8.3,
-      "change_pct": 0.96,
-      "is_positive": true
+      "price": 868.05,
+      "change": -2.0,
+      "change_pct": -0.23,
+      "is_positive": false
     },
     {
       "symbol": "ICICIBANK",
       "currency": "₹",
-      "price": 1685.1,
-      "change": 68.3,
-      "change_pct": 4.22,
-      "is_positive": true
+      "price": 1646.0,
+      "change": -3.7,
+      "change_pct": -0.22,
+      "is_positive": false
     },
     {
       "symbol": "AXISBANK",
       "currency": "₹",
-      "price": 1391.0,
-      "change": 1.0,
-      "change_pct": 0.07,
+      "price": 1410.4,
+      "change": 15.4,
+      "change_pct": 1.1,
       "is_positive": true
     },
     {
       "symbol": "KOTAKBANK",
       "currency": "₹",
-      "price": 511.55,
-      "change": 4.8,
-      "change_pct": 0.95,
+      "price": 519.7,
+      "change": 4.7,
+      "change_pct": 0.91,
       "is_positive": true
     },
     {
       "symbol": "SBIN",
       "currency": "₹",
-      "price": 1164.5,
-      "change": 38.4,
-      "change_pct": 3.41,
-      "is_positive": true
+      "price": 1135.7,
+      "change": -9.3,
+      "change_pct": -0.81,
+      "is_positive": false
     },
     {
       "symbol": "BAJFINANCE",
       "currency": "₹",
-      "price": 1097.45,
-      "change": 8.0,
-      "change_pct": 0.73,
-      "is_positive": true
+      "price": 1086.0,
+      "change": -13.6,
+      "change_pct": -1.24,
+      "is_positive": false
     },
     {
       "symbol": "BAJAJFINSV",
       "currency": "₹",
-      "price": 1884.1,
-      "change": 29.2,
-      "change_pct": 1.57,
-      "is_positive": true
+      "price": 1839.1,
+      "change": -40.0,
+      "change_pct": -2.13,
+      "is_positive": false
     },
     {
       "symbol": "LICI",
       "currency": "₹",
-      "price": 410.0,
-      "change": -0.3,
-      "change_pct": -0.07,
-      "is_positive": false
+      "price": 411.0,
+      "change": 1.0,
+      "change_pct": 0.24,
+      "is_positive": true
     },
     {
       "symbol": "RECLTD",
       "currency": "₹",
-      "price": 305.0,
-      "change": 8.95,
-      "change_pct": 3.02,
-      "is_positive": true
+      "price": 300.1,
+      "change": -1.7,
+      "change_pct": -0.56,
+      "is_positive": false
     },
     {
       "symbol": "MARUTI",
       "currency": "₹",
-      "price": 13880.0,
-      "change": 30.0,
-      "change_pct": 0.22,
-      "is_positive": true
+      "price": 13600.0,
+      "change": -300.0,
+      "change_pct": -2.16,
+      "is_positive": false
     },
     {
       "symbol": "M&M",
       "currency": "₹",
-      "price": 3500.0,
-      "change": 12.0,
-      "change_pct": 0.34,
-      "is_positive": true
+      "price": 3422.0,
+      "change": -77.9,
+      "change_pct": -2.23,
+      "is_positive": false
     },
     {
       "symbol": "BAJAJ-AUTO",
       "currency": "₹",
-      "price": 10550.0,
-      "change": 2.0,
-      "change_pct": 0.02,
-      "is_positive": true
+      "price": 10234.0,
+      "change": -167.0,
+      "change_pct": -1.61,
+      "is_positive": false
     },
     {
       "symbol": "HEROMOTOCO",
       "currency": "₹",
-      "price": 5732.0,
-      "change": -7.0,
-      "change_pct": -0.12,
+      "price": 5450.0,
+      "change": -171.0,
+      "change_pct": -3.04,
       "is_positive": false
     },
     {
       "symbol": "EICHERMOT",
       "currency": "₹",
       "price": 8070.0,
-      "change": -60.0,
-      "change_pct": -0.74,
-      "is_positive": false
+      "change": 59.5,
+      "change_pct": 0.74,
+      "is_positive": true
     },
     {
       "symbol": "TVSMOTOR",
       "currency": "₹",
-      "price": 4613.9,
-      "change": 63.9,
-      "change_pct": 1.4,
-      "is_positive": true
+      "price": 4371.0,
+      "change": -196.7,
+      "change_pct": -4.31,
+      "is_positive": false
     },
     {
       "symbol": "ITC",
       "currency": "₹",
-      "price": 310.55,
-      "change": 5.85,
-      "change_pct": 1.92,
-      "is_positive": true
+      "price": 308.25,
+      "change": -2.3,
+      "change_pct": -0.74,
+      "is_positive": false
     },
     {
       "symbol": "HINDUNILVR",
       "currency": "₹",
-      "price": 2146.7,
-      "change": 19.5,
-      "change_pct": 0.92,
+      "price": 2176.0,
+      "change": 29.3,
+      "change_pct": 1.36,
       "is_positive": true
     },
     {
       "symbol": "ASIANPAINT",
       "currency": "₹",
-      "price": 2546.1,
-      "change": 13.5,
-      "change_pct": 0.53,
+      "price": 2586.4,
+      "change": 21.5,
+      "change_pct": 0.84,
       "is_positive": true
     },
     {
       "symbol": "NESTLEIND",
       "currency": "₹",
-      "price": 1323.8,
-      "change": 7.6,
-      "change_pct": 0.58,
-      "is_positive": true
+      "price": 1302.6,
+      "change": -9.5,
+      "change_pct": -0.72,
+      "is_positive": false
     },
     {
       "symbol": "BRITANNIA",
       "currency": "₹",
-      "price": 4994.8,
-      "change": -66.2,
-      "change_pct": -1.31,
+      "price": 5007.6,
+      "change": -2.4,
+      "change_pct": -0.05,
       "is_positive": false
     },
     {
       "symbol": "COLPAL",
       "currency": "₹",
-      "price": 1819.3,
-      "change": 29.4,
-      "change_pct": 1.64,
-      "is_positive": true
+      "price": 1802.0,
+      "change": -7.0,
+      "change_pct": -0.39,
+      "is_positive": false
     },
     {
       "symbol": "DABUR",
       "currency": "₹",
-      "price": 405.8,
-      "change": -6.95,
-      "change_pct": -1.68,
-      "is_positive": false
+      "price": 417.5,
+      "change": 8.7,
+      "change_pct": 2.13,
+      "is_positive": true
     },
     {
       "symbol": "GODREJCP",
       "currency": "₹",
-      "price": 916.5,
-      "change": -10.4,
-      "change_pct": -1.12,
-      "is_positive": false
+      "price": 934.4,
+      "change": 12.35,
+      "change_pct": 1.34,
+      "is_positive": true
     },
     {
       "symbol": "TATACONSUM",
       "currency": "₹",
-      "price": 1112.2,
-      "change": -42.8,
-      "change_pct": -3.71,
-      "is_positive": false
+      "price": 1133.4,
+      "change": 15.5,
+      "change_pct": 1.39,
+      "is_positive": true
     },
     {
       "symbol": "SUNPHARMA",
       "currency": "₹",
-      "price": 1970.0,
-      "change": 61.0,
-      "change_pct": 3.2,
-      "is_positive": true
+      "price": 1913.4,
+      "change": -34.6,
+      "change_pct": -1.78,
+      "is_positive": false
     },
     {
       "symbol": "CIPLA",
       "currency": "₹",
-      "price": 1455.3,
-      "change": 15.3,
-      "change_pct": 1.06,
-      "is_positive": true
+      "price": 1455.6,
+      "change": -0.4,
+      "change_pct": -0.03,
+      "is_positive": false
     },
     {
       "symbol": "DRREDDY",
       "currency": "₹",
-      "price": 1366.9,
-      "change": -26.5,
-      "change_pct": -1.9,
+      "price": 1378.3,
+      "change": -2.7,
+      "change_pct": -0.2,
       "is_positive": false
     },
     {
       "symbol": "APOLLOHOSP",
       "currency": "₹",
-      "price": 9094.0,
-      "change": -91.0,
-      "change_pct": -0.99,
+      "price": 9110.0,
+      "change": -89.0,
+      "change_pct": -0.97,
       "is_positive": false
     },
     {
       "symbol": "DIVISLAB",
       "currency": "₹",
-      "price": 12158.5,
-      "change": 558.5,
-      "change_pct": 4.81,
+      "price": 12134.0,
+      "change": 233.0,
+      "change_pct": 1.96,
       "is_positive": true
     },
     {
       "symbol": "LUPIN",
       "currency": "₹",
-      "price": 2111.0,
-      "change": 83.0,
-      "change_pct": 4.09,
+      "price": 2152.3,
+      "change": 27.3,
+      "change_pct": 1.28,
       "is_positive": true
     },
     {
       "symbol": "MAXHEALTH",
       "currency": "₹",
-      "price": 1060.5,
-      "change": -11.5,
-      "change_pct": -1.07,
+      "price": 1034.8,
+      "change": -22.6,
+      "change_pct": -2.14,
       "is_positive": false
     },
     {
       "symbol": "LT",
       "currency": "₹",
-      "price": 4200.0,
-      "change": 79.2,
-      "change_pct": 1.92,
-      "is_positive": true
+      "price": 4132.4,
+      "change": -47.6,
+      "change_pct": -1.14,
+      "is_positive": false
     },
     {
       "symbol": "ADANIENT",
       "currency": "₹",
-      "price": 2639.1,
-      "change": -11.0,
-      "change_pct": -0.42,
+      "price": 2618.0,
+      "change": -49.9,
+      "change_pct": -1.87,
       "is_positive": false
     },
     {
       "symbol": "ADANIPORTS",
       "currency": "₹",
-      "price": 1854.0,
-      "change": -40.3,
-      "change_pct": -2.13,
-      "is_positive": false
+      "price": 1867.6,
+      "change": 2.6,
+      "change_pct": 0.14,
+      "is_positive": true
     },
     {
       "symbol": "POWERGRID",
       "currency": "₹",
-      "price": 279.75,
-      "change": 9.85,
-      "change_pct": 3.65,
-      "is_positive": true
+      "price": 271.55,
+      "change": -11.45,
+      "change_pct": -4.05,
+      "is_positive": false
     },
     {
       "symbol": "NTPC",
       "currency": "₹",
-      "price": 335.35,
-      "change": 15.6,
-      "change_pct": 4.88,
-      "is_positive": true
+      "price": 327.35,
+      "change": -6.05,
+      "change_pct": -1.81,
+      "is_positive": false
     },
     {
       "symbol": "TATASTEEL",
       "currency": "₹",
-      "price": 165.75,
-      "change": -0.19,
-      "change_pct": -0.11,
+      "price": 163.02,
+      "change": -3.46,
+      "change_pct": -2.08,
       "is_positive": false
     },
     {
       "symbol": "JINDALSTEL",
       "currency": "₹",
-      "price": 1145.0,
-      "change": 1.6,
-      "change_pct": 0.14,
+      "price": 1143.8,
+      "change": 0.8,
+      "change_pct": 0.07,
       "is_positive": true
     },
     {
       "symbol": "JSWSTEEL",
       "currency": "₹",
-      "price": 1332.4,
-      "change": 5.8,
-      "change_pct": 0.44,
-      "is_positive": true
+      "price": 1333.4,
+      "change": -1.6,
+      "change_pct": -0.12,
+      "is_positive": false
     },
     {
       "symbol": "HINDALCO",
       "currency": "₹",
-      "price": 927.3,
-      "change": 4.3,
-      "change_pct": 0.47,
-      "is_positive": true
+      "price": 910.3,
+      "change": -7.85,
+      "change_pct": -0.85,
+      "is_positive": false
     },
     {
       "symbol": "GRASIM",
       "currency": "₹",
-      "price": 3239.0,
-      "change": 119.0,
-      "change_pct": 3.81,
-      "is_positive": true
+      "price": 3153.6,
+      "change": -70.8,
+      "change_pct": -2.2,
+      "is_positive": false
     },
     {
       "symbol": "COALINDIA",
       "currency": "₹",
-      "price": 390.95,
-      "change": 2.1,
-      "change_pct": 0.54,
+      "price": 393.8,
+      "change": 2.8,
+      "change_pct": 0.72,
       "is_positive": true
     },
     {
       "symbol": "BHARTIARTL",
       "currency": "₹",
-      "price": 2146.3,
-      "change": 57.3,
-      "change_pct": 2.74,
-      "is_positive": true
+      "price": 2097.4,
+      "change": -35.1,
+      "change_pct": -1.65,
+      "is_positive": false
     },
     {
       "symbol": "ONGC",
       "currency": "₹",
-      "price": 223.4,
-      "change": -0.9,
-      "change_pct": -0.4,
+      "price": 223.18,
+      "change": -0.43,
+      "change_pct": -0.19,
       "is_positive": false
     },
     {
       "symbol": "BPCL",
       "currency": "₹",
-      "price": 311.5,
-      "change": -0.5,
-      "change_pct": -0.16,
+      "price": 302.6,
+      "change": -4.4,
+      "change_pct": -1.43,
       "is_positive": false
     },
     {
       "symbol": "IOC",
       "currency": "₹",
-      "price": 142.91,
-      "change": -1.47,
-      "change_pct": -1.02,
+      "price": 143.59,
+      "change": -0.26,
+      "change_pct": -0.18,
       "is_positive": false
     },
     {
       "symbol": "GAIL",
       "currency": "₹",
-      "price": 190.63,
-      "change": 5.62,
-      "change_pct": 3.04,
+      "price": 190.92,
+      "change": 2.02,
+      "change_pct": 1.07,
       "is_positive": true
     },
     {
       "symbol": "INDIGO",
       "currency": "₹",
-      "price": 5644.1,
-      "change": 19.2,
-      "change_pct": 0.34,
-      "is_positive": true
+      "price": 5644.0,
+      "change": -16.0,
+      "change_pct": -0.28,
+      "is_positive": false
     },
     {
       "symbol": "DLF",
       "currency": "₹",
-      "price": 810.0,
-      "change": 2.6,
-      "change_pct": 0.32,
-      "is_positive": true
+      "price": 804.95,
+      "change": -5.05,
+      "change_pct": -0.62,
+      "is_positive": false
     },
     {
       "symbol": "HAL",
       "currency": "₹",
-      "price": 5274.2,
-      "change": 184.2,
-      "change_pct": 3.62,
+      "price": 5410.0,
+      "change": 140.0,
+      "change_pct": 2.66,
       "is_positive": true
     },
     {
       "symbol": "BEL",
       "currency": "₹",
-      "price": 410.65,
-      "change": -3.35,
-      "change_pct": -0.81,
-      "is_positive": false
+      "price": 419.55,
+      "change": 6.95,
+      "change_pct": 1.68,
+      "is_positive": true
     }
   ]
 }
