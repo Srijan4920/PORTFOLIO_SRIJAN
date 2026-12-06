@@ -403,49 +403,49 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 43987.62,
-      "change": 967.95,
-      "change_pct": 2.25,
+      "price": 45913.44,
+      "change": 2893.77,
+      "change_pct": 6.73,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1388.32,
-      "change": 60.38,
-      "change_pct": 4.55,
+      "price": 1423.3,
+      "change": 95.36,
+      "change_pct": 7.18,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 58.87,
-      "change": 2.33,
-      "change_pct": 4.11,
+      "price": 60.99,
+      "change": 4.45,
+      "change_pct": 7.86,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 437.75,
-      "change": 13.38,
-      "change_pct": 3.15,
+      "price": 452.76,
+      "change": 28.39,
+      "change_pct": 6.69,
       "is_positive": true
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
-      "price": 0.12,
+      "price": 0.13,
       "change": 0.0,
-      "change_pct": 0.51,
+      "change_pct": 3.39,
       "is_positive": true
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.74,
-      "change": 0.01,
-      "change_pct": 0.72,
+      "price": 0.77,
+      "change": 0.03,
+      "change_pct": 4.55,
       "is_positive": true
     },
     {
@@ -453,23 +453,23 @@
       "currency": "$",
       "price": 0.05,
       "change": 0.0,
-      "change_pct": 2.11,
+      "change_pct": 8.34,
       "is_positive": true
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.51,
-      "change": -0.0,
-      "change_pct": -0.33,
-      "is_positive": false
+      "price": 0.53,
+      "change": 0.02,
+      "change_pct": 3.96,
+      "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.37,
-      "change": 0.11,
-      "change_pct": 1.5,
+      "price": 7.53,
+      "change": 0.26,
+      "change_pct": 3.62,
       "is_positive": true
     },
     {
@@ -703,14 +703,6 @@
       "change": 11.35,
       "change_pct": 1.23,
       "is_positive": true
-    },
-    {
-      "symbol": "TATACONSUM",
-      "currency": "₹",
-      "price": 1117.8,
-      "change": -12.2,
-      "change_pct": -1.08,
-      "is_positive": false
     },
     {
       "symbol": "SUNPHARMA",
