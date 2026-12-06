@@ -403,74 +403,74 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 42787.16,
-      "change": -2632.25,
-      "change_pct": -5.8,
-      "is_positive": false
+      "price": 43842.07,
+      "change": 822.4,
+      "change_pct": 1.91,
+      "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1320.06,
-      "change": -93.04,
-      "change_pct": -6.58,
-      "is_positive": false
+      "price": 1380.97,
+      "change": 53.03,
+      "change_pct": 3.99,
+      "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 56.16,
-      "change": -1.42,
-      "change_pct": -2.47,
-      "is_positive": false
+      "price": 58.51,
+      "change": 1.97,
+      "change_pct": 3.48,
+      "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 422.13,
-      "change": -6.77,
-      "change_pct": -1.58,
-      "is_positive": false
+      "price": 436.84,
+      "change": 12.47,
+      "change_pct": 2.94,
+      "is_positive": true
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
       "price": 0.12,
-      "change": 0.0,
-      "change_pct": 0.06,
-      "is_positive": true
+      "change": -0.0,
+      "change_pct": -0.43,
+      "is_positive": false
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.73,
-      "change": -0.0,
-      "change_pct": -0.47,
-      "is_positive": false
+      "price": 0.74,
+      "change": 0.0,
+      "change_pct": 0.29,
+      "is_positive": true
     },
     {
       "symbol": "DOGE-USD",
       "currency": "$",
-      "price": 0.04,
-      "change": -0.0,
-      "change_pct": -5.88,
-      "is_positive": false
+      "price": 0.05,
+      "change": 0.0,
+      "change_pct": 1.55,
+      "is_positive": true
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.5,
+      "price": 0.51,
       "change": -0.0,
-      "change_pct": -0.57,
+      "change_pct": -0.63,
       "is_positive": false
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.21,
-      "change": -0.32,
-      "change_pct": -4.27,
-      "is_positive": false
+      "price": 7.38,
+      "change": 0.12,
+      "change_pct": 1.64,
+      "is_positive": true
     },
     {
       "symbol": "RELIANCE",
