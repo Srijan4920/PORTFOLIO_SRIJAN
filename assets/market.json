@@ -12,7 +12,7 @@
       "symbol": "MSFT",
       "currency": "$",
       "price": 439.2,
-      "change": 7.91,
+      "change": 7.9,
       "change_pct": 1.83,
       "is_positive": true
     },
@@ -100,16 +100,16 @@
       "symbol": "ARM",
       "currency": "$",
       "price": 192.6,
-      "change": 10.71,
-      "change_pct": 5.89,
+      "change": 10.55,
+      "change_pct": 5.79,
       "is_positive": true
     },
     {
       "symbol": "MU",
       "currency": "$",
       "price": 859.81,
-      "change": 43.16,
-      "change_pct": 5.29,
+      "change": 43.51,
+      "change_pct": 5.33,
       "is_positive": true
     },
     {
@@ -403,49 +403,49 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 45843.24,
-      "change": 1861.5,
-      "change_pct": 4.23,
+      "price": 45161.4,
+      "change": 391.93,
+      "change_pct": 0.88,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1489.25,
-      "change": 130.56,
-      "change_pct": 9.61,
+      "price": 1449.07,
+      "change": 13.92,
+      "change_pct": 0.97,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 57.83,
-      "change": 3.68,
-      "change_pct": 6.79,
+      "price": 56.37,
+      "change": 0.38,
+      "change_pct": 0.68,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 444.72,
-      "change": 14.88,
-      "change_pct": 3.46,
+      "price": 438.24,
+      "change": 3.45,
+      "change_pct": 0.79,
       "is_positive": true
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
       "price": 0.13,
-      "change": 0.01,
-      "change_pct": 7.72,
+      "change": 0.0,
+      "change_pct": 2.29,
       "is_positive": true
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.78,
-      "change": 0.05,
-      "change_pct": 6.15,
+      "price": 0.77,
+      "change": 0.01,
+      "change_pct": 1.45,
       "is_positive": true
     },
     {
@@ -453,23 +453,23 @@
       "currency": "$",
       "price": 0.05,
       "change": 0.0,
-      "change_pct": 6.85,
+      "change_pct": 1.6,
       "is_positive": true
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
       "price": 0.58,
-      "change": 0.05,
-      "change_pct": 9.56,
+      "change": 0.01,
+      "change_pct": 2.14,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.65,
-      "change": 0.69,
-      "change_pct": 10.0,
+      "price": 7.56,
+      "change": 0.12,
+      "change_pct": 1.57,
       "is_positive": true
     },
     {
@@ -535,14 +535,6 @@
       "change": 20.6,
       "change_pct": 1.26,
       "is_positive": true
-    },
-    {
-      "symbol": "AXISBANK",
-      "currency": "₹",
-      "price": 1429.7,
-      "change": -4.2,
-      "change_pct": -0.29,
-      "is_positive": false
     },
     {
       "symbol": "KOTAKBANK",
