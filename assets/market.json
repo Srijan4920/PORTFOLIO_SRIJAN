@@ -403,41 +403,41 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 46949.77,
-      "change": 1247.04,
-      "change_pct": 2.73,
+      "price": 47247.68,
+      "change": 1544.95,
+      "change_pct": 3.38,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1564.93,
-      "change": 50.12,
-      "change_pct": 3.31,
+      "price": 1561.5,
+      "change": 46.69,
+      "change_pct": 3.08,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 60.12,
-      "change": 2.43,
-      "change_pct": 4.21,
+      "price": 60.35,
+      "change": 2.66,
+      "change_pct": 4.6,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 455.08,
-      "change": 12.21,
-      "change_pct": 2.76,
+      "price": 455.99,
+      "change": 13.12,
+      "change_pct": 2.96,
       "is_positive": true
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
-      "price": 0.14,
+      "price": 0.13,
       "change": 0.0,
-      "change_pct": 3.58,
+      "change_pct": 1.98,
       "is_positive": true
     },
     {
@@ -445,7 +445,7 @@
       "currency": "$",
       "price": 0.8,
       "change": 0.03,
-      "change_pct": 3.27,
+      "change_pct": 3.64,
       "is_positive": true
     },
     {
@@ -453,23 +453,23 @@
       "currency": "$",
       "price": 0.05,
       "change": 0.0,
-      "change_pct": 4.36,
+      "change_pct": 4.31,
       "is_positive": true
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.6,
-      "change": 0.02,
-      "change_pct": 2.65,
+      "price": 0.59,
+      "change": 0.01,
+      "change_pct": 1.36,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 8.0,
-      "change": 0.17,
-      "change_pct": 2.2,
+      "price": 7.97,
+      "change": 0.14,
+      "change_pct": 1.83,
       "is_positive": true
     },
     {
