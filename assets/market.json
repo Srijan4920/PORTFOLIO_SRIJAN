@@ -403,49 +403,49 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 46788.63,
-      "change": 1085.9,
-      "change_pct": 2.38,
+      "price": 46949.77,
+      "change": 1247.04,
+      "change_pct": 2.73,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1555.99,
-      "change": 41.18,
-      "change_pct": 2.72,
+      "price": 1564.93,
+      "change": 50.12,
+      "change_pct": 3.31,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 59.48,
-      "change": 1.79,
-      "change_pct": 3.1,
+      "price": 60.12,
+      "change": 2.43,
+      "change_pct": 4.21,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 450.1,
-      "change": 7.23,
-      "change_pct": 1.63,
+      "price": 455.08,
+      "change": 12.21,
+      "change_pct": 2.76,
       "is_positive": true
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
-      "price": 0.13,
+      "price": 0.14,
       "change": 0.0,
-      "change_pct": 2.87,
+      "change_pct": 3.58,
       "is_positive": true
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.79,
-      "change": 0.02,
-      "change_pct": 2.51,
+      "price": 0.8,
+      "change": 0.03,
+      "change_pct": 3.27,
       "is_positive": true
     },
     {
@@ -453,23 +453,23 @@
       "currency": "$",
       "price": 0.05,
       "change": 0.0,
-      "change_pct": 3.06,
+      "change_pct": 4.36,
       "is_positive": true
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.59,
-      "change": 0.01,
-      "change_pct": 1.17,
+      "price": 0.6,
+      "change": 0.02,
+      "change_pct": 2.65,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 8.01,
-      "change": 0.18,
-      "change_pct": 2.3,
+      "price": 8.0,
+      "change": 0.17,
+      "change_pct": 2.2,
       "is_positive": true
     },
     {
