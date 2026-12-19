@@ -403,33 +403,33 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 47247.68,
-      "change": 1544.95,
-      "change_pct": 3.38,
+      "price": 46987.45,
+      "change": 1284.72,
+      "change_pct": 2.81,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1561.5,
-      "change": 46.69,
-      "change_pct": 3.08,
+      "price": 1548.46,
+      "change": 33.65,
+      "change_pct": 2.22,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 60.35,
-      "change": 2.66,
-      "change_pct": 4.6,
+      "price": 59.89,
+      "change": 2.2,
+      "change_pct": 3.81,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 455.99,
-      "change": 13.12,
-      "change_pct": 2.96,
+      "price": 452.53,
+      "change": 9.66,
+      "change_pct": 2.18,
       "is_positive": true
     },
     {
@@ -437,15 +437,15 @@
       "currency": "$",
       "price": 0.13,
       "change": 0.0,
-      "change_pct": 1.98,
+      "change_pct": 1.67,
       "is_positive": true
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.8,
-      "change": 0.03,
-      "change_pct": 3.64,
+      "price": 0.79,
+      "change": 0.02,
+      "change_pct": 2.74,
       "is_positive": true
     },
     {
@@ -453,7 +453,7 @@
       "currency": "$",
       "price": 0.05,
       "change": 0.0,
-      "change_pct": 4.31,
+      "change_pct": 3.71,
       "is_positive": true
     },
     {
@@ -461,15 +461,15 @@
       "currency": "$",
       "price": 0.59,
       "change": 0.01,
-      "change_pct": 1.36,
+      "change_pct": 1.21,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.97,
-      "change": 0.14,
-      "change_pct": 1.83,
+      "price": 7.87,
+      "change": 0.04,
+      "change_pct": 0.53,
       "is_positive": true
     },
     {
@@ -615,14 +615,6 @@
       "change": -46.0,
       "change_pct": -0.44,
       "is_positive": false
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "currency": "₹",
-      "price": 5338.0,
-      "change": 59.5,
-      "change_pct": 1.13,
-      "is_positive": true
     },
     {
       "symbol": "EICHERMOT",
