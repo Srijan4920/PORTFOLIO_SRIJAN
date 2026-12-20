@@ -403,33 +403,33 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 47042.09,
-      "change": 4.02,
-      "change_pct": 0.01,
-      "is_positive": true
+      "price": 46482.77,
+      "change": -555.3,
+      "change_pct": -1.18,
+      "is_positive": false
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1567.96,
-      "change": 4.64,
-      "change_pct": 0.3,
-      "is_positive": true
+      "price": 1546.39,
+      "change": -16.93,
+      "change_pct": -1.08,
+      "is_positive": false
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 60.14,
-      "change": -0.14,
-      "change_pct": -0.24,
+      "price": 59.25,
+      "change": -1.03,
+      "change_pct": -1.71,
       "is_positive": false
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 453.15,
-      "change": -0.85,
-      "change_pct": -0.19,
+      "price": 449.2,
+      "change": -4.8,
+      "change_pct": -1.06,
       "is_positive": false
     },
     {
@@ -437,15 +437,15 @@
       "currency": "$",
       "price": 0.13,
       "change": -0.0,
-      "change_pct": -0.79,
+      "change_pct": -1.87,
       "is_positive": false
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.79,
-      "change": -0.0,
-      "change_pct": -0.49,
+      "price": 0.78,
+      "change": -0.01,
+      "change_pct": -1.55,
       "is_positive": false
     },
     {
@@ -453,23 +453,23 @@
       "currency": "$",
       "price": 0.05,
       "change": -0.0,
-      "change_pct": -0.6,
+      "change_pct": -1.83,
       "is_positive": false
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.6,
-      "change": -0.0,
-      "change_pct": -0.07,
+      "price": 0.59,
+      "change": -0.01,
+      "change_pct": -1.4,
       "is_positive": false
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.9,
-      "change": -0.01,
-      "change_pct": -0.09,
+      "price": 7.82,
+      "change": -0.08,
+      "change_pct": -1.02,
       "is_positive": false
     },
     {
