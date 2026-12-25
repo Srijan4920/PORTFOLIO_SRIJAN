@@ -403,74 +403,74 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 50220.01,
-      "change": 1027.2,
-      "change_pct": 2.09,
+      "price": 49541.32,
+      "change": 348.51,
+      "change_pct": 0.71,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1597.49,
-      "change": 37.39,
-      "change_pct": 2.4,
+      "price": 1577.67,
+      "change": 17.57,
+      "change_pct": 1.13,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 62.22,
-      "change": 0.96,
-      "change_pct": 1.57,
-      "is_positive": true
+      "price": 61.05,
+      "change": -0.21,
+      "change_pct": -0.34,
+      "is_positive": false
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 470.55,
-      "change": 7.18,
-      "change_pct": 1.55,
+      "price": 466.77,
+      "change": 3.4,
+      "change_pct": 0.73,
       "is_positive": true
     },
     {
       "symbol": "ADA-USD",
       "currency": "$",
       "price": 0.13,
-      "change": 0.0,
-      "change_pct": 1.76,
-      "is_positive": true
+      "change": -0.0,
+      "change_pct": -1.09,
+      "is_positive": false
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.82,
-      "change": 0.01,
-      "change_pct": 1.29,
+      "price": 0.81,
+      "change": 0.0,
+      "change_pct": 0.19,
       "is_positive": true
     },
     {
       "symbol": "DOGE-USD",
       "currency": "$",
       "price": 0.05,
-      "change": 0.0,
-      "change_pct": 1.25,
-      "is_positive": true
+      "change": -0.0,
+      "change_pct": -0.26,
+      "is_positive": false
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.57,
-      "change": 0.01,
-      "change_pct": 2.39,
+      "price": 0.56,
+      "change": 0.0,
+      "change_pct": 0.67,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 8.0,
-      "change": 0.06,
-      "change_pct": 0.74,
-      "is_positive": true
+      "price": 7.86,
+      "change": -0.08,
+      "change_pct": -1.04,
+      "is_positive": false
     },
     {
       "symbol": "RELIANCE",
@@ -710,14 +710,6 @@
       "price": 1140.0,
       "change": -10.0,
       "change_pct": -0.87,
-      "is_positive": false
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "currency": "₹",
-      "price": 2130.5,
-      "change": -23.5,
-      "change_pct": -1.09,
       "is_positive": false
     },
     {
