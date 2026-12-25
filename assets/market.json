@@ -403,33 +403,33 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 49541.32,
-      "change": 348.51,
-      "change_pct": 0.71,
+      "price": 49738.57,
+      "change": 545.76,
+      "change_pct": 1.11,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1577.67,
-      "change": 17.57,
-      "change_pct": 1.13,
+      "price": 1587.48,
+      "change": 27.38,
+      "change_pct": 1.75,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 61.05,
-      "change": -0.21,
-      "change_pct": -0.34,
-      "is_positive": false
+      "price": 61.29,
+      "change": 0.03,
+      "change_pct": 0.05,
+      "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 466.77,
-      "change": 3.4,
-      "change_pct": 0.73,
+      "price": 466.94,
+      "change": 3.57,
+      "change_pct": 0.77,
       "is_positive": true
     },
     {
@@ -437,15 +437,15 @@
       "currency": "$",
       "price": 0.13,
       "change": -0.0,
-      "change_pct": -1.09,
+      "change_pct": -0.94,
       "is_positive": false
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.81,
-      "change": 0.0,
-      "change_pct": 0.19,
+      "price": 0.82,
+      "change": 0.01,
+      "change_pct": 0.77,
       "is_positive": true
     },
     {
@@ -453,7 +453,7 @@
       "currency": "$",
       "price": 0.05,
       "change": -0.0,
-      "change_pct": -0.26,
+      "change_pct": -0.22,
       "is_positive": false
     },
     {
@@ -461,15 +461,15 @@
       "currency": "$",
       "price": 0.56,
       "change": 0.0,
-      "change_pct": 0.67,
+      "change_pct": 0.33,
       "is_positive": true
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.86,
-      "change": -0.08,
-      "change_pct": -1.04,
+      "price": 7.9,
+      "change": -0.04,
+      "change_pct": -0.47,
       "is_positive": false
     },
     {
@@ -710,6 +710,14 @@
       "price": 1140.0,
       "change": -10.0,
       "change_pct": -0.87,
+      "is_positive": false
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "currency": "₹",
+      "price": 2130.5,
+      "change": -23.5,
+      "change_pct": -1.09,
       "is_positive": false
     },
     {
