@@ -403,33 +403,33 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 49215.5,
-      "change": -642.38,
-      "change_pct": -1.29,
+      "price": 49392.87,
+      "change": -465.01,
+      "change_pct": -0.93,
       "is_positive": false
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1568.25,
-      "change": -19.64,
-      "change_pct": -1.24,
+      "price": 1577.5,
+      "change": -10.39,
+      "change_pct": -0.65,
       "is_positive": false
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 59.92,
-      "change": -1.44,
-      "change_pct": -2.35,
+      "price": 60.14,
+      "change": -1.22,
+      "change_pct": -1.99,
       "is_positive": false
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 465.02,
-      "change": -2.62,
-      "change_pct": -0.56,
+      "price": 466.91,
+      "change": -0.73,
+      "change_pct": -0.16,
       "is_positive": false
     },
     {
@@ -437,7 +437,7 @@
       "currency": "$",
       "price": 0.13,
       "change": -0.0,
-      "change_pct": -2.09,
+      "change_pct": -2.39,
       "is_positive": false
     },
     {
@@ -445,7 +445,7 @@
       "currency": "$",
       "price": 0.81,
       "change": -0.01,
-      "change_pct": -1.65,
+      "change_pct": -1.42,
       "is_positive": false
     },
     {
@@ -453,7 +453,7 @@
       "currency": "$",
       "price": 0.05,
       "change": -0.0,
-      "change_pct": -1.87,
+      "change_pct": -1.77,
       "is_positive": false
     },
     {
@@ -461,15 +461,15 @@
       "currency": "$",
       "price": 0.54,
       "change": -0.02,
-      "change_pct": -3.42,
+      "change_pct": -3.17,
       "is_positive": false
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.83,
+      "price": 7.84,
       "change": -0.11,
-      "change_pct": -1.44,
+      "change_pct": -1.36,
       "is_positive": false
     },
     {
