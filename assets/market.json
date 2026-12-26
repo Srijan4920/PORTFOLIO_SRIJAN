@@ -345,14 +345,6 @@
       "is_positive": false
     },
     {
-      "symbol": "CAT",
-      "currency": "$",
-      "price": 588.78,
-      "change": 2.21,
-      "change_pct": 0.38,
-      "is_positive": true
-    },
-    {
       "symbol": "GE",
       "currency": "$",
       "price": 360.12,
@@ -403,33 +395,33 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 49392.87,
-      "change": -465.01,
-      "change_pct": -0.93,
+      "price": 49435.38,
+      "change": -422.5,
+      "change_pct": -0.85,
       "is_positive": false
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1577.5,
-      "change": -10.39,
-      "change_pct": -0.65,
+      "price": 1579.39,
+      "change": -8.5,
+      "change_pct": -0.54,
       "is_positive": false
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 60.14,
-      "change": -1.22,
-      "change_pct": -1.99,
+      "price": 60.27,
+      "change": -1.09,
+      "change_pct": -1.78,
       "is_positive": false
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 466.91,
-      "change": -0.73,
-      "change_pct": -0.16,
+      "price": 466.98,
+      "change": -0.66,
+      "change_pct": -0.14,
       "is_positive": false
     },
     {
@@ -437,7 +429,7 @@
       "currency": "$",
       "price": 0.13,
       "change": -0.0,
-      "change_pct": -2.39,
+      "change_pct": -2.32,
       "is_positive": false
     },
     {
@@ -445,7 +437,7 @@
       "currency": "$",
       "price": 0.81,
       "change": -0.01,
-      "change_pct": -1.42,
+      "change_pct": -1.47,
       "is_positive": false
     },
     {
@@ -453,7 +445,7 @@
       "currency": "$",
       "price": 0.05,
       "change": -0.0,
-      "change_pct": -1.77,
+      "change_pct": -2.28,
       "is_positive": false
     },
     {
@@ -461,7 +453,7 @@
       "currency": "$",
       "price": 0.54,
       "change": -0.02,
-      "change_pct": -3.17,
+      "change_pct": -3.54,
       "is_positive": false
     },
     {
