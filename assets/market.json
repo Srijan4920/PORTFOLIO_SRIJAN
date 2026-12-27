@@ -403,33 +403,33 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 49313.95,
-      "change": 16.48,
-      "change_pct": 0.03,
+      "price": 49748.8,
+      "change": 451.34,
+      "change_pct": 0.92,
       "is_positive": true
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1579.45,
-      "change": 1.37,
-      "change_pct": 0.09,
+      "price": 1591.65,
+      "change": 13.57,
+      "change_pct": 0.86,
       "is_positive": true
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 59.94,
-      "change": 0.01,
-      "change_pct": 0.02,
+      "price": 60.3,
+      "change": 0.37,
+      "change_pct": 0.62,
       "is_positive": true
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 468.18,
-      "change": 1.6,
-      "change_pct": 0.34,
+      "price": 469.0,
+      "change": 2.42,
+      "change_pct": 0.52,
       "is_positive": true
     },
     {
@@ -437,15 +437,15 @@
       "currency": "$",
       "price": 0.13,
       "change": -0.0,
-      "change_pct": -0.24,
+      "change_pct": -0.09,
       "is_positive": false
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.8,
+      "price": 0.81,
       "change": 0.0,
-      "change_pct": 0.12,
+      "change_pct": 0.21,
       "is_positive": true
     },
     {
@@ -453,7 +453,7 @@
       "currency": "$",
       "price": 0.05,
       "change": -0.0,
-      "change_pct": -0.68,
+      "change_pct": -0.29,
       "is_positive": false
     },
     {
@@ -461,16 +461,16 @@
       "currency": "$",
       "price": 0.54,
       "change": -0.0,
-      "change_pct": -0.73,
+      "change_pct": -0.12,
       "is_positive": false
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.79,
-      "change": -0.03,
-      "change_pct": -0.37,
-      "is_positive": false
+      "price": 7.87,
+      "change": 0.05,
+      "change_pct": 0.67,
+      "is_positive": true
     },
     {
       "symbol": "RELIANCE",
@@ -590,6 +590,14 @@
       "price": 279.85,
       "change": -0.45,
       "change_pct": -0.16,
+      "is_positive": false
+    },
+    {
+      "symbol": "MARUTI",
+      "currency": "₹",
+      "price": 13231.0,
+      "change": -258.0,
+      "change_pct": -1.91,
       "is_positive": false
     },
     {
