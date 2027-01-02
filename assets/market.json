@@ -403,33 +403,33 @@
     {
       "symbol": "BTC-USD",
       "currency": "$",
-      "price": 47452.82,
-      "change": -1869.62,
-      "change_pct": -3.79,
+      "price": 47082.23,
+      "change": -255.21,
+      "change_pct": -0.54,
       "is_positive": false
     },
     {
       "symbol": "ETH-USD",
       "currency": "$",
-      "price": 1558.11,
-      "change": -39.51,
-      "change_pct": -2.47,
+      "price": 1538.06,
+      "change": -10.66,
+      "change_pct": -0.69,
       "is_positive": false
     },
     {
       "symbol": "SOL-USD",
       "currency": "$",
-      "price": 58.84,
-      "change": -0.92,
-      "change_pct": -1.54,
+      "price": 57.82,
+      "change": -0.75,
+      "change_pct": -1.28,
       "is_positive": false
     },
     {
       "symbol": "BNB-USD",
       "currency": "$",
-      "price": 450.26,
-      "change": -12.75,
-      "change_pct": -2.75,
+      "price": 447.85,
+      "change": -1.59,
+      "change_pct": -0.35,
       "is_positive": false
     },
     {
@@ -437,15 +437,15 @@
       "currency": "$",
       "price": 0.12,
       "change": -0.0,
-      "change_pct": -1.77,
+      "change_pct": -1.72,
       "is_positive": false
     },
     {
       "symbol": "XRP-USD",
       "currency": "$",
-      "price": 0.73,
+      "price": 0.72,
       "change": -0.01,
-      "change_pct": -1.38,
+      "change_pct": -0.9,
       "is_positive": false
     },
     {
@@ -453,23 +453,23 @@
       "currency": "$",
       "price": 0.04,
       "change": -0.0,
-      "change_pct": -5.27,
+      "change_pct": -0.36,
       "is_positive": false
     },
     {
       "symbol": "DOT-USD",
       "currency": "$",
-      "price": 0.51,
+      "price": 0.5,
       "change": -0.01,
-      "change_pct": -1.91,
+      "change_pct": -1.88,
       "is_positive": false
     },
     {
       "symbol": "LINK-USD",
       "currency": "$",
-      "price": 7.23,
-      "change": -0.17,
-      "change_pct": -2.31,
+      "price": 7.13,
+      "change": -0.08,
+      "change_pct": -1.08,
       "is_positive": false
     },
     {
